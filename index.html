@@ -391,6 +391,7 @@
       overflow: hidden;
     }
 
+    .proj-item.nolink { cursor: default; }
     .proj-item:first-child { border-top: 1px solid var(--border); }
 
     /* sweep bg on hover */
@@ -587,6 +588,7 @@
       .hamburger { display: flex; }
       section { padding: 60px 20px; }
       #hero { padding: 80px 20px 0; }
+      .hero-name { font-size: 16.5vw; }
       .hero-body { flex-direction: column; align-items: flex-start; gap: 28px; }
       .hero-aside { align-items: flex-start; text-align: left; }
       .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
@@ -712,52 +714,113 @@
     <h2 class="sec-title">Projects</h2>
   </div>
   <ul class="proj-list">
-
-    <li class="proj-item" data-r tabindex="0" role="link"
+      <li class="proj-item" data-r tabindex="0" role="link"
+        onclick="window.open('https://israfsiz.web.app','_blank')"
+        onkeydown="if(event.key==='Enter')window.open('https://israfsiz.web.app','_blank')">
+        <span class="proj-num">01</span>
+        <div>
+          <div class="proj-name">İSRAFSIZ</div>
+          <p class="proj-desc">
+            Surplus-food marketplace for Turkey. Bakeries and cafés list end-of-day boxes at a discount; buyers reserve in the app and pick up with a delivery code or QR. Built-in map and walking routes.
+          </p>
+          <div class="proj-tags">
+            <span class="proj-tag">Android</span>
+            <span class="proj-tag">Kotlin</span>
+            <span class="proj-tag">Jetpack Compose</span>
+            <span class="proj-tag">Firebase</span>
+            <span class="proj-tag">OpenStreetMap</span>
+          </div>
+        </div>
+        <div class="proj-side">
+          <span class="proj-year">2026</span>
+          <span class="proj-arrow">↗</span>
+        </div>
+      </li>
+      <li class="proj-item" data-r tabindex="0" role="link"
+        onclick="window.open('https://porsiyon.web.app','_blank')"
+        onkeydown="if(event.key==='Enter')window.open('https://porsiyon.web.app','_blank')">
+        <span class="proj-num">02</span>
+        <div>
+          <div class="proj-name">PORSİYON</div>
+          <p class="proj-desc">
+            AI calorie tracker. Snap a photo of any meal and it estimates the portion and calories. Includes an AI nutrition chat, recipes, Health Connect sync and cloud backup.
+          </p>
+          <div class="proj-tags">
+            <span class="proj-tag">Android</span>
+            <span class="proj-tag">Kotlin</span>
+            <span class="proj-tag">Jetpack Compose</span>
+            <span class="proj-tag">Gemini</span>
+            <span class="proj-tag">Play Billing</span>
+          </div>
+        </div>
+        <div class="proj-side">
+          <span class="proj-year">2026</span>
+          <span class="proj-arrow">↗</span>
+        </div>
+      </li>
+      <li class="proj-item" data-r tabindex="0" role="link"
         onclick="window.open('https://github.com/htmert10/gecit','_blank')"
         onkeydown="if(event.key==='Enter')window.open('https://github.com/htmert10/gecit','_blank')">
-      <span class="proj-num">01</span>
-      <div>
-        <div class="proj-name">GEÇİT</div>
-        <p class="proj-desc">
-          Turns any Android phone into a Quest-style mixed-reality headset. Real-time depth estimation, 3D UI anchoring, and passthrough AR — no dedicated hardware required.
-        </p>
-        <div class="proj-tags">
-          <span class="proj-tag">Android</span>
-          <span class="proj-tag">Kotlin</span>
-          <span class="proj-tag">ARCore</span>
-          <span class="proj-tag">OpenGL ES</span>
-          <span class="proj-tag">Depth API</span>
+        <span class="proj-num">03</span>
+        <div>
+          <div class="proj-name">GEÇİT</div>
+          <p class="proj-desc">
+            Turns any Android phone into a Quest-style mixed-reality headset. Real-time depth estimation, 3D UI anchoring, and passthrough AR — no dedicated hardware required.
+          </p>
+          <div class="proj-tags">
+            <span class="proj-tag">Android</span>
+            <span class="proj-tag">Kotlin</span>
+            <span class="proj-tag">ARCore</span>
+            <span class="proj-tag">OpenGL ES</span>
+            <span class="proj-tag">Depth API</span>
+          </div>
         </div>
-      </div>
-      <div class="proj-side">
-        <span class="proj-year">2026</span>
-        <span class="proj-arrow">↗</span>
-      </div>
-    </li>
-
-    <li class="proj-item" data-r tabindex="0" role="link"
+        <div class="proj-side">
+          <span class="proj-year">2026</span>
+          <span class="proj-arrow">↗</span>
+        </div>
+      </li>
+      <li class="proj-item" data-r tabindex="0" role="link"
         onclick="window.open('https://github.com/htmert10/nobetci','_blank')"
         onkeydown="if(event.key==='Enter')window.open('https://github.com/htmert10/nobetci','_blank')">
-      <span class="proj-num">02</span>
-      <div>
-        <div class="proj-name">NÖBETÇİ</div>
-        <p class="proj-desc">
-          Face-recognition security system with a PySide6 desktop dashboard and Android companion app. Detects and logs unknown individuals in real time using on-device ML.
-        </p>
-        <div class="proj-tags">
-          <span class="proj-tag">Python</span>
-          <span class="proj-tag">PySide6</span>
-          <span class="proj-tag">OpenCV</span>
-          <span class="proj-tag">face_recognition</span>
-          <span class="proj-tag">Android</span>
+        <span class="proj-num">04</span>
+        <div>
+          <div class="proj-name">NÖBETÇİ</div>
+          <p class="proj-desc">
+            Face-recognition security system with a PySide6 desktop dashboard and Android companion app. Detects and logs unknown individuals in real time using on-device ML.
+          </p>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">PySide6</span>
+            <span class="proj-tag">OpenCV</span>
+            <span class="proj-tag">face_recognition</span>
+            <span class="proj-tag">Android</span>
+          </div>
         </div>
-      </div>
-      <div class="proj-side">
-        <span class="proj-year">2026</span>
-        <span class="proj-arrow">↗</span>
-      </div>
-    </li>
+        <div class="proj-side">
+          <span class="proj-year">2026</span>
+          <span class="proj-arrow">↗</span>
+        </div>
+      </li>
+      <li class="proj-item nolink" data-r >
+        <span class="proj-num">05</span>
+        <div>
+          <div class="proj-name">İSABET</div>
+          <p class="proj-desc">
+            Training log for ISSF pistol shooters. Reads paper targets from a photo with on-device computer vision, tracks scores over time and gives AI coaching on each session.
+          </p>
+          <div class="proj-tags">
+            <span class="proj-tag">Android</span>
+            <span class="proj-tag">Kotlin</span>
+            <span class="proj-tag">OpenCV</span>
+            <span class="proj-tag">Gemini</span>
+          </div>
+        </div>
+        <div class="proj-side">
+          <span class="proj-year">2026</span>
+          
+        </div>
+      </li>
 
   </ul>
 </section>
